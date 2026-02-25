@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NPR Empresarial Wear - Tienda Online</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="#" class="logo" onclick="showSection('home')">
+                <!-- <i class="fas fa-tshirt"></i> -->
+                 <img src="img/tu-logo.png" class="logo" alt="">
+                NPR Empresarial Wear
+            </a>
+            <ul class="nav-links">
+                <li><a onclick="showSection('home')">Inicio</a></li>
+                <li><a onclick="showSection('products')">Productos</a></li>
+                <li><a onclick="showSection('about')">Nosotros</a></li>
+                <li><a onclick="showSection('contact')">Contacto</a></li>
+                <li class="cart-icon" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Uniformes Corporativos de Alta Calidad</h1>
+            <p>Transforma la imagen de tu empresa con nuestras líneas de uniformes profesionales</p>
+            <button class="cta-button" onclick="showSection('products')">Ver Catálogo</button>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">Nuestras Categorías</h2>
+            <div class="category-grid">
+                <div class="category-card active" onclick="filterProducts('all')">
+                    <i class="fas fa-th-large"></i>
+                    <h3>Todos</h3>
+                </div>
+                <div class="category-card" onclick="filterProducts('corporativo')">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Corporativos</h3>
+                </div>
+                <div class="category-card" onclick="filterProducts('industrial')">
+                    <i class="fas fa-hard-hat"></i>
+                    <h3>Industriales</h3>
+                </div>
+                <div class="category-card" onclick="filterProducts('medico')">
+                    <i class="fas fa-stethoscope"></i>
+                    <h3>Médicos</h3>
+                </div>
+                <div class="category-card" onclick="filterProducts('cocina')">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Cocina</h3>
+                </div>
+                <div class="category-card" onclick="filterProducts('seguridad')">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Seguridad</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section active" id="products">
+        <div class="container">
+            <h2 class="section-title">Catálogo de Productos</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be injected here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">Quiénes Somos</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>NPR Empresarial Wear representa una nueva etapa en la industria textil corporativa. Con años de experiencia en el sector, nos hemos convertido en el aliado estratégico que las empresas necesitan para proyectar una imagen profesional.</p>
+                    <p>Nuestro enfoque integral abarca desde el diseño conceptual hasta la entrega final, garantizando que cada prenda refleje los valores y la identidad única de tu organización.</p>
+                </div>
+                <div class="about-image">
+                    <i class="fas fa-users"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-card">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong>Dirección</strong>
+                        <p>CR 29 oeste 16D 84, Poblado Campestre, Valle del Cauca</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <strong>WhatsApp</strong>
+                        <p>+57 318 297 8393</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>Email</strong>
+                        <p>nprempresarialwear@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>NPR Empresarial Wear</h3>
+                <p>Tu aliado estratégico en imagen corporativa. Uniformes de calidad para empresas que buscan destacar.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <p><a href="#" onclick="showSection('home')">Inicio</a></p>
+                <p><a href="#" onclick="showSection('products')">Productos</a></p>
+                <p><a href="#" onclick="showSection('about')">Nosotros</a></p>
+                <p><a href="#" onclick="showSection('contact')">Contacto</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p><i class="fas fa-phone"></i> +57 318 297 8393</p>
+                <p><i class="fas fa-envelope"></i> nprempresarialwear@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Valle del Cauca, Colombia</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 NPR Empresarial Wear. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="overlay" id="overlay" onclick="toggleCart()"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2><i class="fas fa-shopping-cart"></i> Tu Carrito</h2>
+            <button class="close-cart" onclick="toggleCart()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0 COP</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn" onclick="openCheckout()" disabled>Proceder al Pago</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-content">
+            <div class="checkout-header">
+                <h2><i class="fas fa-credit-card"></i> Finalizar Compra</h2>
+                <button class="close-cart" onclick="closeCheckout()"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="checkout-body">
+                <div class="order-summary" id="orderSummary">
+                    <!-- Order summary injected here -->
+                </div>
+                <form id="checkoutForm" onsubmit="processOrder(event)">
+                    <div class="form-group">
+                        <label>Nombre Completo *</label>
+                        <input type="text" name="fullname" required placeholder="Tu nombre completo">
+                    </div>
+                    <div class="form-group">
+                        <label>Correo Electrónico *</label>
+                        <input type="email" name="email" required placeholder="tu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Teléfono *</label>
+                        <input type="tel" name="phone" required placeholder="+57 300 000 0000">
+                    </div>
+                    <div class="form-group">
+                        <label>Dirección de Entrega *</label>
+                        <textarea name="address" rows="3" required placeholder="Dirección completa"></textarea>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Ciudad *</label>
+                            <input type="text" name="city" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Departamento *</label>
+                            <input type="text" name="state" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Método de Pago *</label>
+                        <select name="payment" required>
+                            <option value="">Selecciona un método</option>
+                            <option value="transfer">Transferencia Bancaria</option>
+                            <option value="nequi">Nequi</option>
+                            <option value="daviplata">Daviplata</option>
+                            <option value="cash">Pago Contra Entrega</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="place-order-btn">
+                        <i class="fas fa-check-circle"></i> Confirmar Pedido
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div class="product-modal" id="productModal">
+        <div class="product-modal-content">
+            <button class="close-modal" onclick="closeProductModal()"><i class="fas fa-times"></i></button>
+            <div class="product-modal-image" id="modalImage">
+                <i class="fas fa-tshirt"></i>
+            </div>
+            <div class="product-modal-info" id="modalInfo">
+                <!-- Product details injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div class="success-message" id="successMessage">
+        <i class="fas fa-check-circle"></i>
+        <span id="successText">Producto agregado al carrito</span>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/573182978393" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
